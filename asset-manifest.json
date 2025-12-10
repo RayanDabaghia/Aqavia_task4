@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Aqavia_task4/static/css/main.0cbb02e6.css",
+    "main.js": "/Aqavia_task4/static/js/main.1978cb2a.js",
+    "static/js/453.348cc76a.chunk.js": "/Aqavia_task4/static/js/453.348cc76a.chunk.js",
+    "index.html": "/Aqavia_task4/index.html",
+    "main.0cbb02e6.css.map": "/Aqavia_task4/static/css/main.0cbb02e6.css.map",
+    "main.1978cb2a.js.map": "/Aqavia_task4/static/js/main.1978cb2a.js.map",
+    "453.348cc76a.chunk.js.map": "/Aqavia_task4/static/js/453.348cc76a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0cbb02e6.css",
+    "static/js/main.1978cb2a.js"
+  ]
+}
